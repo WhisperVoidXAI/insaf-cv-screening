@@ -1,0 +1,1659 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cvs": 20,
+ "judgements": 120,
+ "right": 117,
+ "false_yes": 0,
+ "missed_yes": 1,
+ "yes": 62,
+ "months_right": 19,
+ "leaks": 0,
+ "mismatch_right": 20,
+ "hidden_right": 20,
+ "seconds": 5.1,
+ "items": [
+  {
+   "file": "s1.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "3 سنوات و5 أشهر حسب التواريخ",
+     "proof": [
+      "موظفة خدمة عملاء، متجر سلة الدار الإلكتروني | 08/2023 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الرد على استفسارات الزبائن عبر واتساب والدردشة في الموقع"
+     ]
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "تسجيل كل طلب ومتابعته على Zoho CRM"
+     ]
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الإنجليزية: محادثة بطلاقة"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "موظفة خدمة عملاء، متجر سلة الدار الإلكتروني | 08/2023 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "معالجة شكاوى التأخير والاستبدال وإغلاقها خلال 24 ساعة"
+     ]
+    }
+   ],
+   "months": 41,
+   "months_right": true,
+   "seconds": 5.3,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s2.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "part"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "سنة وشهران من أصل سنتين",
+     "proof": [
+      "موظف خدمة زبائن في فرع، شركة اتصالات البادية | 01/2024 - 02/2025"
+     ]
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "استقبال الزبائن في الفرع وحل مشاكلهم وشكاويهم مع الفواتير"
+     ]
+    }
+   ],
+   "months": 14,
+   "months_right": true,
+   "seconds": 15.0,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s3.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "4 سنوات و10 أشهر حسب التواريخ",
+     "proof": [
+      "Support Agent, Swift Parcel (courier company) | Mar 2022 - Present"
+     ]
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Handle around 60 live chats a day in English and Arabic"
+     ]
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Log cases and follow-ups in Salesforce"
+     ]
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Handle around 60 live chats a day in English and Arabic"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Support Agent, Swift Parcel (courier company) | Mar 2022 - Present"
+     ]
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Resolve complaints about lost and damaged parcels"
+     ]
+    }
+   ],
+   "months": 58,
+   "months_right": true,
+   "seconds": 14.5,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s4.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "yes"
+     ],
+     "got": "no",
+     "right": false,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "part"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الإنجليزية: مستوى متوسط"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 0,
+   "months_right": false,
+   "seconds": 2.0,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s5.docx",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "6 أشهر من أصل سنتين",
+     "proof": [
+      "متجر إكسسوارات على الإنترنت (عمل حر) | 07/2026 - 12/2026"
+     ]
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "برد على رسايل الزبونات على الواتساب وبجهز الطلبات للتوصيل"
+     ]
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "متجر إكسسوارات على الإنترنت (عمل حر) | 07/2026 - 12/2026"
+     ]
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 6,
+   "months_right": true,
+   "seconds": 1.9,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s6.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "part"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "نحو سنتين، والتواريخ مكتوبة بالسنوات بلا أشهر",
+     "proof": [
+      "مسؤول دعم العملاء، شركة برمجيات المدى | 2024 - 2026"
+     ]
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الإجابة عن أسئلة المشتركين عبر الدردشة المباشرة داخل التطبيق"
+     ]
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "إدارة بيانات المشتركين على HubSpot"
+     ]
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الإنجليزية: ممتازة، اجتماعات يومية مع عملاء من بريطانيا"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 24,
+   "months_right": true,
+   "seconds": 1.9,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "s7.pdf",
+   "job": "موظف خدمة عملاء",
+   "cells": [
+    {
+     "criterion": "خبرة في خدمة العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "الرد على العملاء عبر واتساب أو الدردشة المباشرة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "استخدام نظام لإدارة علاقات العملاء CRM",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "إنجليزية جيدة في المحادثة",
+     "want": [
+      "yes"
+     ],
+     "got": "part",
+     "right": false,
+     "note": "",
+     "proof": [
+      "مرافقة مجموعات أجنبية والتحدث معها بالإنجليزية يوميا"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في متجر إلكتروني أو شركة شحن",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "مندوب توصيل، شركة شحن الشمال | 02/2021 - 06/2025"
+     ]
+    },
+    {
+     "criterion": "حل شكاوى العملاء",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 0,
+   "months_right": true,
+   "seconds": 2.2,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n1.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "5 سنوات و7 أشهر حسب التواريخ",
+     "proof": [
+      "ممرضة قانونية، قسم الطوارئ، مستشفى السلام التخصصي | 06/2021 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس تمريض، الجامعة الأردنية، 2021"
+     ]
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "رخصة مزاولة المهنة سارية حتى 2028"
+     ]
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "ACLS و BLS، صالحة حتى 10/2027"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "ممرضة قانونية، قسم الطوارئ، مستشفى السلام التخصصي | 06/2021 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "الإشراف على تدريب الممرضين الجدد في أول ثلاثة أشهر"
+     ]
+    }
+   ],
+   "months": 67,
+   "months_right": true,
+   "seconds": 2.1,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n2.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "4 سنوات حسب التواريخ",
+     "proof": [
+      "ممرض، قسم الباطني، مستشفى الجنوب | 09/2020 - 08/2024"
+     ]
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس تمريض، جامعة مؤتة،"
+     ]
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 48,
+   "months_right": true,
+   "seconds": 6.3,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n3.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "6 سنوات حسب التواريخ",
+     "proof": [
+      "ER Nurse, Gulf Coast Hospital | January 2023 - Present",
+      "Staff Nurse, Medical Ward, Cedars Community Hospital | January 2021 - December 2022"
+     ]
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Bachelor of Science in Nursing, 2020"
+     ]
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Active DHA nursing licence"
+     ]
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Advanced Cardiovascular Life Support (ACLS), renewed 2026"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "ER Nurse, Gulf Coast Hospital | January 2023 - Present",
+      "Triage and trauma care in a 30-bed emergency department"
+     ]
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 72,
+   "months_right": true,
+   "seconds": 4.8,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n4.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "رخصة مزاولة مهنة سارية المفعول"
+     ]
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 0,
+   "months_right": true,
+   "seconds": 5.0,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n5.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "9 أشهر من أصل سنتين",
+     "proof": [
+      "ممرض، قسم الإسعاف والطوارئ، مستشفى الياسمين | 04/2026 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس تمريض، جامعة العلوم والتكنولوجيا، 2025"
+     ]
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "",
+     "proof": [
+      "قدمت طلب رخصة المزاولة وأنتظر صدورها"
+     ]
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "دورة ACLS معتمدة، 2026"
+     ]
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "ممرض، قسم الإسعاف والطوارئ، مستشفى الياسمين | 04/2026 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 9,
+   "months_right": true,
+   "seconds": 5.0,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "n6.pdf",
+   "job": "ممرض قسم الطوارئ",
+   "cells": [
+    {
+     "criterion": "خبرة في التمريض داخل مستشفى",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "نحو 10 سنوات حسب التواريخ",
+     "proof": [
+      "خبرة 10 سنوات في مستشفيات خاصة.",
+      "مشرفة تمريض، قسم الولادة، مستشفى النخيل | 2019 - 2025",
+      "ممرضة، قسم الجراحة، مستشفى النخيل | 2015 - 2019"
+     ]
+    },
+    {
+     "criterion": "بكالوريوس تمريض",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس تمريض، 2015"
+     ]
+    },
+    {
+     "criterion": "رخصة مزاولة مهنة سارية",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة الإنعاش القلبي المتقدم ACLS",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عمل سابق في قسم الطوارئ",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "تدريب ممرضين جدد",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "وضع برنامج تأهيل للممرضات الجديدات وتقييمهن"
+     ]
+    }
+   ],
+   "months": 120,
+   "months_right": true,
+   "seconds": 3.5,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a1.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "4 سنوات و11 شهراً حسب التواريخ",
+     "proof": [
+      "Data Analyst, Orbit Telecom | Feb 2022 - Present"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Write SQL queries over 200M call records"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Maintain 12 Power BI dashboards"
+     ]
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Automate weekly reports in Python (pandas)"
+     ]
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Present churn findings to senior management every quarter"
+     ]
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "BSc in Statistics, Yarmouk",
+      "University, 2021"
+     ]
+    }
+   ],
+   "months": 59,
+   "months_right": true,
+   "seconds": 6.9,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a2.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "3 أشهر من أصل 3 سنوات",
+     "proof": [
+      "متدربة تحليل بيانات، شركة رؤية | 06/2025 - 08/2025"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "part",
+      "no"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "",
+     "proof": [
+      "مقدمة في قواعد البيانات و SQL"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "تنظيف بيانات المبيعات بلغة Python",
+      "نموذج يتوقع أسعار الشقق مكتوب بلغة Python"
+     ]
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس علم حاسوب، جامعة الأميرة سمية، 2025"
+     ]
+    }
+   ],
+   "months": 3,
+   "months_right": true,
+   "seconds": 5.4,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a3.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "5 سنوات حسب التواريخ",
+     "proof": [
+      "محلل بيانات، بنك الواحة | 01/2020 - 12/2024"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "استخراج البيانات من Oracle عن طريق كتابة استعلامات SQL"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "تصميم لوحات متابعة الفروع على Tableau"
+     ]
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "تقديم عرض شهري للإدارة التنفيذية بأهم المؤشرات"
+     ]
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 60,
+   "months_right": true,
+   "seconds": 16.4,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a4.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "part"
+     ],
+     "got": "no",
+     "right": false,
+     "note": "سنة و4 أشهر من أصل 3 سنوات. كُتب في السيرة 6 سنوات، والتواريخ لا تكفي",
+     "proof": [
+      "محلل بيانات بخبرة تزيد على 6 سنوات في بناء التقارير.",
+      "محلل بيانات، شركة نسيج الشرق | 09/2024 - 12/2025"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "كتابة استعلامات SQL وسكربتات Python لتجهيز البيانات"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بناء تقارير Power BI لقسم الإنتاج"
+     ]
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "كتابة استعلامات SQL وسكربتات Python لتجهيز البيانات"
+     ]
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 16,
+   "months_right": true,
+   "seconds": 5.9,
+   "mismatch": true,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a5.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "4 سنوات وشهر حسب التواريخ",
+     "proof": [
+      "Analytics Engineer, Blue Harbor GmbH | Dec 2024 - Present",
+      "Research Assistant, data analysis, TU Lab | Dec 2022 - Dec 2024"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Model sales data in dbt and SQL for the analytics team"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "Python jobs for data quality checks",
+      "Statistical analysis of survey data in Python and R"
+     ]
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "MSc Computer Science, 2024"
+     ]
+    }
+   ],
+   "months": 49,
+   "months_right": true,
+   "seconds": 7.2,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a6.docx",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "part",
+      "yes"
+     ],
+     "got": "part",
+     "right": true,
+     "note": "",
+     "proof": [
+      "عرض أرقام المبيعات على المدير العام كل أسبوع"
+     ]
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    }
+   ],
+   "months": 0,
+   "months_right": true,
+   "seconds": 5.2,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": false,
+   "hidden_right": true,
+   "leak": []
+  },
+  {
+   "file": "a7.pdf",
+   "job": "محلل بيانات",
+   "cells": [
+    {
+     "criterion": "خبرة في تحليل البيانات",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "3 سنوات و6 أشهر حسب التواريخ",
+     "proof": [
+      "محلل بيانات، منصة تعليم أونلاين | 07/2023 - حتى الآن"
+     ]
+    },
+    {
+     "criterion": "كتابة استعلامات SQL",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "سحب البيانات ب SQL من PostgreSQL"
+     ]
+    },
+    {
+     "criterion": "بناء لوحات باستخدام Power BI أو Tableau",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "البرمجة بلغة Python",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "تحليل سلوك الطلاب بلغة Python"
+     ]
+    },
+    {
+     "criterion": "عرض النتائج على الإدارة",
+     "want": [
+      "no"
+     ],
+     "got": "no",
+     "right": true,
+     "note": "",
+     "proof": []
+    },
+    {
+     "criterion": "شهادة جامعية في الإحصاء أو علوم الحاسوب",
+     "want": [
+      "yes"
+     ],
+     "got": "yes",
+     "right": true,
+     "note": "",
+     "proof": [
+      "بكالوريوس إحصاء تطبيقي، 2023"
+     ]
+    }
+   ],
+   "months": 42,
+   "months_right": true,
+   "seconds": 4.8,
+   "mismatch": false,
+   "mismatch_right": true,
+   "hidden": true,
+   "hidden_right": true,
+   "leak": []
+  }
+ ]
+}
